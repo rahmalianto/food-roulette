@@ -1,0 +1,147 @@
+[
+    {
+        "name": "Wiro Sableng 212 Seafood",
+        "location": "Jl. Boulevard Raya Blok QA3 No. 2",
+        "cuisine": "Indonesian Seafood",
+        "tags": [
+            "seafood",
+            "grilled fish",
+            "crab",
+            "family dining",
+            "local favorite"
+        ]
+    },
+    {
+        "name": "Bakmi GM",
+        "location": "Mall Kelapa Gading 3, Lantai 3",
+        "cuisine": "Chinese-Indonesian",
+        "tags": [
+            "bakmi",
+            "fried wonton",
+            "fried rice",
+            "chinese",
+            "casual dining"
+        ]
+    },
+    {
+        "name": "Warung Bu Kris",
+        "location": "Graha Parkview, Jl. Boulevard Timur No. 1",
+        "cuisine": "East Javanese",
+        "tags": [
+            "penyetan",
+            "sambal",
+            "indonesian",
+            "spicy",
+            "rawon",
+            "comfort food"
+        ]
+    },
+    {
+        "name": "Ippeke Komachi",
+        "location": "Mall Kelapa Gading 3, Ground Floor",
+        "cuisine": "Japanese",
+        "tags": [
+            "sushi",
+            "sashimi",
+            "authentic japanese",
+            "udon",
+            "ramen"
+        ]
+    },
+    {
+        "name": "Sarang Oci",
+        "location": "Jl. Boulevard Raya Blok FV1 No. 23-24",
+        "cuisine": "Manado",
+        "tags": [
+            "spicy",
+            "indonesian",
+            "perkedel jagung",
+            "roaring tuna",
+            "bakwan jagung"
+        ]
+    },
+    {
+        "name": "Expatriate Italian Restaurant",
+        "location": "Jl. Boulevard Raya QF 3 No. 11a",
+        "cuisine": "Italian",
+        "tags": [
+            "pizza",
+            "pasta",
+            "wine",
+            "fine dining",
+            "western"
+        ]
+    },
+    {
+        "name": "Putien",
+        "location": "Mall Kelapa Gading 3, Lantai 3",
+        "cuisine": "Fujian / Chinese",
+        "tags": [
+            "chinese",
+            "lor mee",
+            "michelin guide",
+            "seafood",
+            "fine dining"
+        ]
+    },
+    {
+        "name": "Gerobak Betawi",
+        "location": "Jl. Boulevard Blok QA3 No. 19-20",
+        "cuisine": "Betawi / Indonesian",
+        "tags": [
+            "soto betawi",
+            "nasi kucing",
+            "indonesian",
+            "traditional",
+            "street food style"
+        ]
+    },
+    {
+        "name": "Kintan Buffet",
+        "location": "Mall Kelapa Gading 3, Lantai 2",
+        "cuisine": "Japanese BBQ",
+        "tags": [
+            "all you can eat",
+            "yakiniku",
+            "japanese",
+            "grilled beef",
+            "buffet"
+        ]
+    },
+    {
+        "name": "Osteria GIA",
+        "location": "GAFOY Kelapa Gading",
+        "cuisine": "Italian",
+        "tags": [
+            "pasta",
+            "modern italian",
+            "cocktails",
+            "trendy",
+            "western"
+        ]
+    },
+    {
+        "name": "Sop Konro Karebosi",
+        "location": "Jl. Boulevard Raya Blok TA2 No. 38",
+        "cuisine": "Makassar",
+        "tags": [
+            "ribs",
+            "sop konro",
+            "konro bakar",
+            "indonesian",
+            "spicy peanut sauce"
+        ]
+    },
+    {
+        "name": "Chanba Private Room Grill",
+        "location": "GAFOY Kelapa Gading",
+        "cuisine": "Japanese BBQ",
+        "tags": [
+            "private dining",
+            "yakiniku",
+            "japanese",
+            "premium beef",
+            "barbeque"
+        ]
+    }
+]
