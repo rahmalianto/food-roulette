@@ -96,26 +96,113 @@
         </div>
       </section>
 
-      <!-- ══ View 2: Manage Restaurants (placeholder for Phase 2) ══ -->
+      <!-- ══ View 2: Manage Restaurants ══ -->
       <section class="view" id="manage-view">
-        <div class="manage-placeholder">
-          <div class="placeholder-icon">🚧</div>
-          <h2 class="placeholder-title">Restaurant Manager</h2>
-          <p class="placeholder-text">
-            Coming soon! You'll be able to add, edit, and remove restaurants
-            here.
-          </p>
-          <button
-            class="btn btn-ghost"
-            data-view="roulette"
-            id="btn-back-roulette"
-          >
-            <span>🎲</span>
-            <span>Back to Roulette</span>
-          </button>
+        <div class="manage-container">
+
+          <!-- Header -->
+          <div class="manage-header">
+            <div class="manage-header-left">
+              <h2 class="manage-title">📋 Your Restaurants</h2>
+              <span class="manage-count" id="manage-count"></span>
+            </div>
+            <button class="btn btn-primary" id="btn-add-restaurant">
+              <span>＋</span>
+              <span>Add New</span>
+            </button>
+          </div>
+
+          <!-- Restaurant Grid -->
+          <div class="restaurant-grid" id="restaurant-grid">
+            <!-- Cards rendered by JS -->
+          </div>
+
+          <!-- Empty State -->
+          <div class="empty-state hidden" id="empty-state">
+            <div class="empty-icon">🍽️</div>
+            <h3 class="empty-title">No restaurants yet!</h3>
+            <p class="empty-text">Add your first restaurant to get started with the roulette.</p>
+            <button class="btn btn-primary" id="btn-add-empty">
+              <span>＋</span>
+              <span>Add Restaurant</span>
+            </button>
+          </div>
+
         </div>
       </section>
     </main>
+
+    <!-- ═══ Modal: Add / Edit Restaurant ═══ -->
+    <div class="modal-overlay hidden" id="modal-overlay">
+      <div class="modal" id="modal" role="dialog" aria-labelledby="modal-title">
+        <div class="modal-header">
+          <h3 class="modal-title" id="modal-title">Add Restaurant</h3>
+          <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+        </div>
+        <form class="modal-form" id="modal-form" novalidate>
+          <input type="hidden" id="form-id" />
+
+          <div class="form-group">
+            <label class="form-label" for="form-name">Restaurant Name <span class="required">*</span></label>
+            <input type="text" class="form-input" id="form-name" placeholder="e.g., Bakmi GM" autocomplete="off" />
+            <span class="form-error hidden" id="error-name">Name is required</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="form-location">Location <span class="required">*</span></label>
+            <input type="text" class="form-input" id="form-location" placeholder="e.g., Mall Kelapa Gading 3, Lt. 3" autocomplete="off" />
+            <span class="form-error hidden" id="error-location">Location is required</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="form-cuisine">Cuisine <span class="required">*</span></label>
+            <input type="text" class="form-input" id="form-cuisine" placeholder="e.g., Japanese, Italian, Indonesian" autocomplete="off" />
+            <span class="form-error hidden" id="error-cuisine">Cuisine is required</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Tags</label>
+            <div class="tag-input-container" id="tag-input-container">
+              <div class="tag-chips" id="tag-chips">
+                <!-- Tag chips rendered by JS -->
+              </div>
+              <input type="text" class="tag-input" id="form-tags" placeholder="Type and press Enter or comma" autocomplete="off" />
+            </div>
+            <span class="form-hint">Separate tags with Enter or comma</span>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-ghost" id="modal-cancel">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="modal-save">
+              <span>💾</span>
+              <span>Save</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ═══ Modal: Delete Confirmation ═══ -->
+    <div class="modal-overlay hidden" id="delete-overlay">
+      <div class="modal modal-sm" id="delete-modal" role="alertdialog" aria-labelledby="delete-title">
+        <div class="modal-header">
+          <h3 class="modal-title" id="delete-title">🗑️ Delete Restaurant</h3>
+        </div>
+        <div class="delete-body">
+          <p class="delete-message">Are you sure you want to delete <strong id="delete-name"></strong>?</p>
+          <p class="delete-warning">This action cannot be undone.</p>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="delete-cancel">Cancel</button>
+          <button type="button" class="btn btn-danger" id="delete-confirm">
+            <span>🗑️</span>
+            <span>Delete</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
 
     <!-- ═══ Footer ═══ -->
     <footer class="footer" id="footer">

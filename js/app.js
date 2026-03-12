@@ -5,6 +5,7 @@
 
 import { initStore } from './store.js';
 import { initRoulette } from './roulette.js';
+import { initManage, renderRestaurantList } from './manage.js';
 
 // ── DOM References ──
 const navLinks = document.querySelectorAll('[data-view]');
@@ -20,8 +21,9 @@ async function init() {
   // 2. Setup navigation
   setupRouter();
 
-  // 3. Initialize roulette view
+  // 3. Initialize modules
   initRoulette();
+  initManage();
 
   console.log('🎰 Food Roulette initialized!');
 }
@@ -61,6 +63,11 @@ function switchView(viewName) {
       view.classList.remove('active');
     }
   });
+
+  // Re-render manage view when switching to it
+  if (viewName === 'manage') {
+    renderRestaurantList();
+  }
 }
 
 // ── Start the app ──
